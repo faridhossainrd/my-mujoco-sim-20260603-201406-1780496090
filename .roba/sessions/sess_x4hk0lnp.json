@@ -1,0 +1,12 @@
+{
+  "sessionId": "sess_x4hk0lnp",
+  "fullHistory": [
+    {
+      "role": "assistant",
+      "content": "Hey! I'm Roba Copilot — your co-pilot for the Unitree G1. Here's what we can do together:\n\n🤖 Motion & Poses\n\"Wave hello with one arm\"\n\"Do a squat and stand up\"\n\"Strike a superhero pose\"\n\n⚙️ Simulation & Physics\n\"See how it walks on different surfaces\"\n\"Test balance when pushed gently\"\n\"Simulate carrying a lightweight box\"\n\n🛠️ Customise & Extend\n\"Add a hat accessory and see how it moves\"\n\"Program a dance routine to music\"\n\"Experiment with different stiffness settings for smoother motion\""
+    }
+  ],
+  "compressionCount": 0,
+  "workspaceRoot": "/home/farid/mojoco/robacreatorhub_server2/roba/roba-laravel/repos/faridhossainrd/my-mujoco-sim-20260603-201406-1780496090",
+  "savedAt": 1780498218288
+}
