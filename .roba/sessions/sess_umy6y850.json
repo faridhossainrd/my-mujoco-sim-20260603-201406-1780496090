@@ -1,0 +1,16 @@
+{
+  "sessionId": "sess_umy6y850",
+  "fullHistory": [
+    {
+      "role": "assistant",
+      "content": "Hey! I'm Roba Copilot — your co-pilot for the Unitree G1. Here's what we can do together:\n\n🤖 Motion & Poses\n\"Wave hello with smooth arm movements\"\n\"Perform a dynamic jumping motion\"\n\"Transition smoothly from sitting to standing\"\n\n⚙️ Simulation & Physics\n\"Test stability on uneven terrain\"\n\"Simulate walking with varying gait patterns\"\n\"Explore balance recovery after pushes\"\n\n🛠️ Customise & Extend\n\"Add a payload and observe adjustments\"\n\"Modify limb lengths for different reach\"\n\"Experiment with custom foot geometries\""
+    },
+    {
+      "role": "user",
+      "content": "make the robot arm perform an action of bending over 45 degrees, turning slightly, pinching the fingers to grasp something and then standing up right again"
+    }
+  ],
+  "compressionCount": 0,
+  "workspaceRoot": "/home/farid/mojoco/robacreatorhub_server2/roba/roba-laravel/repos/faridhossainrd/my-mujoco-sim-20260603-201406-1780496090",
+  "savedAt": 1780496493414
+}
